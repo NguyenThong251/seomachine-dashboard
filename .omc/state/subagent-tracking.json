@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "a37f8579a54da5fb8",
+      "agent_type": "Explore",
+      "started_at": "2026-04-15T02:49:23.056Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-04-15T02:51:01.921Z",
+      "duration_ms": 98865
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 1,
+  "total_failed": 0,
+  "last_updated": "2026-04-15T02:51:02.026Z"
+}

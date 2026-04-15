@@ -1,0 +1,302 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1776221320747,
+  "projectRoot": "D:\\seomachine",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "examples",
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "config": {
+      "path": "config",
+      "purpose": "Configuration files",
+      "fileCount": 1,
+      "lastAccessed": 1776221320718,
+      "keyFiles": [
+        "competitors.example.json"
+      ]
+    },
+    "context": {
+      "path": "context",
+      "purpose": null,
+      "fileCount": 11,
+      "lastAccessed": 1776221320720,
+      "keyFiles": [
+        "ai-citation-targets.md",
+        "brand-voice.md",
+        "competitor-analysis.md",
+        "cro-best-practices.md",
+        "features.md"
+      ]
+    },
+    "data_sources": {
+      "path": "data_sources",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1776221320720,
+      "keyFiles": [
+        "README.md",
+        "requirements.txt"
+      ]
+    },
+    "drafts": {
+      "path": "drafts",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1776221320720,
+      "keyFiles": []
+    },
+    "examples": {
+      "path": "examples",
+      "purpose": "Example code",
+      "fileCount": 0,
+      "lastAccessed": 1776221320721,
+      "keyFiles": []
+    },
+    "output": {
+      "path": "output",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1776221320721,
+      "keyFiles": [
+        "podcast-ads-guide-2025.md",
+        "podcast-advertising-complete-guide.md",
+        "podcast-advertising-rewrite-2025.md"
+      ]
+    },
+    "published": {
+      "path": "published",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1776221320722,
+      "keyFiles": []
+    },
+    "research": {
+      "path": "research",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1776221320722,
+      "keyFiles": []
+    },
+    "rewrites": {
+      "path": "rewrites",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1776221320722,
+      "keyFiles": []
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 3,
+      "lastAccessed": 1776221320723,
+      "keyFiles": [
+        "test_dataforseo_resilience.py",
+        "test_google_analytics_compat.py",
+        "test_research_quick_wins_helpers.py"
+      ]
+    },
+    "topics": {
+      "path": "topics",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1776221320728,
+      "keyFiles": [
+        "example-topic-idea.md"
+      ]
+    },
+    "wordpress": {
+      "path": "wordpress",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1776221320730,
+      "keyFiles": [
+        "functions-snippet.php",
+        "README.md",
+        "seo-machine-yoast-rest.php"
+      ]
+    },
+    "data_sources\\config": {
+      "path": "data_sources\\config",
+      "purpose": "Configuration files",
+      "fileCount": 1,
+      "lastAccessed": 1776221320734,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "",
+      "accessCount": 6,
+      "lastAccessed": 1776224545473,
+      "type": "directory"
+    },
+    {
+      "path": ".claude\\skills\\AGENTS.md",
+      "accessCount": 3,
+      "lastAccessed": 1776224498683,
+      "type": "file"
+    },
+    {
+      "path": "data_sources\\modules\\AGENTS.md",
+      "accessCount": 3,
+      "lastAccessed": 1776224500249,
+      "type": "file"
+    },
+    {
+      "path": "C:\\Users\\admin\\.claude\\projects\\D--seomachine\\memory\\user_project_overview.md",
+      "accessCount": 3,
+      "lastAccessed": 1776229077779,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 2,
+      "lastAccessed": 1776224772201,
+      "type": "file"
+    },
+    {
+      "path": "context\\brand-voice.md",
+      "accessCount": 2,
+      "lastAccessed": 1776227751442,
+      "type": "file"
+    },
+    {
+      "path": "context\\seo-guidelines.md",
+      "accessCount": 2,
+      "lastAccessed": 1776227755186,
+      "type": "file"
+    },
+    {
+      "path": "context\\features.md",
+      "accessCount": 2,
+      "lastAccessed": 1776228151047,
+      "type": "file"
+    },
+    {
+      "path": "context\\target-keywords.md",
+      "accessCount": 2,
+      "lastAccessed": 1776228153930,
+      "type": "file"
+    },
+    {
+      "path": "context\\internal-links-map.md",
+      "accessCount": 2,
+      "lastAccessed": 1776228156424,
+      "type": "file"
+    },
+    {
+      "path": "context\\competitor-analysis.md",
+      "accessCount": 2,
+      "lastAccessed": 1776228713682,
+      "type": "file"
+    },
+    {
+      "path": "context\\style-guide.md",
+      "accessCount": 2,
+      "lastAccessed": 1776228884389,
+      "type": "file"
+    },
+    {
+      "path": "CLAUDE.md",
+      "accessCount": 1,
+      "lastAccessed": 1776221498204,
+      "type": "file"
+    },
+    {
+      "path": "data_sources\\modules\\data_aggregator.py",
+      "accessCount": 1,
+      "lastAccessed": 1776221498361,
+      "type": "file"
+    },
+    {
+      "path": "AGENTS.md",
+      "accessCount": 1,
+      "lastAccessed": 1776221668410,
+      "type": "file"
+    },
+    {
+      "path": "data_sources\\AGENTS.md",
+      "accessCount": 1,
+      "lastAccessed": 1776224360603,
+      "type": "file"
+    },
+    {
+      "path": "context\\AGENTS.md",
+      "accessCount": 1,
+      "lastAccessed": 1776224367419,
+      "type": "file"
+    },
+    {
+      "path": "tests\\AGENTS.md",
+      "accessCount": 1,
+      "lastAccessed": 1776224382464,
+      "type": "file"
+    },
+    {
+      "path": "examples\\castos\\AGENTS.md",
+      "accessCount": 1,
+      "lastAccessed": 1776224384359,
+      "type": "file"
+    },
+    {
+      "path": ".claude\\AGENTS.md",
+      "accessCount": 1,
+      "lastAccessed": 1776224537318,
+      "type": "file"
+    },
+    {
+      "path": "HUONG-DAN-SU-DUNG.md",
+      "accessCount": 1,
+      "lastAccessed": 1776224891809,
+      "type": "file"
+    },
+    {
+      "path": "C:\\Users\\admin\\.claude\\projects\\D--seomachine\\memory\\user_profile.md",
+      "accessCount": 1,
+      "lastAccessed": 1776224929751,
+      "type": "file"
+    },
+    {
+      "path": "C:\\Users\\admin\\.claude\\projects\\D--seomachine\\memory\\MEMORY.md",
+      "accessCount": 1,
+      "lastAccessed": 1776224930591,
+      "type": "file"
+    },
+    {
+      "path": "HUONG-DAN- TRIEN-KHAI-HUONG-LIEU.md",
+      "accessCount": 1,
+      "lastAccessed": 1776229045197,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
